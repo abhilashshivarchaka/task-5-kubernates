@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: simple-config
+  namespace: simple-app
+data:
+  WELCOME_MSG: "Hello from Kubernetes!"
+
